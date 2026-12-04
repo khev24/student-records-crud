@@ -50,5 +50,7 @@ After starting Docker and importing the database:
    http://localhost:8083/student-records-crud/
 
 # Our Team Motto
+- Team Motto: MAMAMOCODE - Michael
+- Team Motto: Bugs fear us.
 - Team motto: kaya natin 'to guys
 - Team Motto: MAMAMOCODE - Michael
