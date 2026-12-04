@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
       try {
         const res = await apiRequest('update.php', 'POST', { id: editId, name, course, year_level });
         if (res.success) {
-          alert('Student updated successfully!');
+        alert('Student updated successfully! Name: ' + name);
           delete form.dataset.editId;
           if (addBtn) addBtn.textContent = 'Add Student';
           form.reset();
