@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
   
         if (res.success) {
-          showMessage('Student added successfully!');
+            showMessage('Student added successfully! Name: ' + name);
           form.reset();
           if (typeof window.loadStudents === 'function') {
             window.loadStudents();
