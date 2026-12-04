@@ -52,3 +52,5 @@ After starting Docker and importing the database:
 # Our Team Motto
 - Team Motto: MAMAMOCODE - Michael
 - Team Motto: Bugs fear us.
+- Team motto: kaya natin 'to guys
+- Team Motto: MAMAMOCODE - Michael
