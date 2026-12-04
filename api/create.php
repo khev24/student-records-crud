@@ -1,6 +1,6 @@
 <?php
 // Prepared statement gamit para safe sa SQL injection at sa O'Brien
-// Validation: name at course required, year_level 1-6 lang
+// Validation: name at course required, year_level 1-6 langs
 // Member 2: Create feature
 require_once '../config/db.php';
 
