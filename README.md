@@ -48,3 +48,6 @@ After starting Docker and importing the database:
 1. Open your browser.
 2. Visit the application:
    http://localhost:8083/student-records-crud/
+
+# Our Team Motto
+- Team Motto: TBD
