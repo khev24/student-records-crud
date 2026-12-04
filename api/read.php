@@ -1,4 +1,3 @@
-
 <?php
 // Member 3: Read feature
 require_once '../config/db.php';
